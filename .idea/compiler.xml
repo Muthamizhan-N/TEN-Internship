@@ -7,7 +7,10 @@
         <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
         <outputRelativeToContentRoot value="true" />
         <module name="OOPS" />
+<<<<<<< HEAD
         <module name="First" />
+=======
+>>>>>>> 552cb0906d10b292920e234055d3416b0d35a9e3
       </profile>
     </annotationProcessing>
   </component>
